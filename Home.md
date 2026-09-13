@@ -15,7 +15,7 @@ Ho implementato un sistema di collisioni che evita che il protagonista passi att
 Quando il gioco parte si avvicineranno nemici al giocatore, una volta uccisi ne appariranno altri, da posizioni casuali.
 
 ## Responsabilità
-Il progetto è dtato diviso in diversi package: entita,gui,tile e userInput.
+Il progetto è stato diviso in diversi package: entita,gui,tile e userInput.
 ___
 Nel sottopackage entita ho inserito tutte le classi che sono direttamente responsabili delle entita sullo schermo:
 * Entita è una classe astratta responsabile di definire le entita, se in futuro si volessero aggiungere altre entita basta estendere questa classe;
